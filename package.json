@@ -1,0 +1,11 @@
+{
+  "name": "webhook-idempotency-verifier",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "HMAC-SHA256 webhook signature verifier and idempotent event-key deduplication harness.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "author": "Rayees Yousuf",
+  "license": "MIT"
+}
